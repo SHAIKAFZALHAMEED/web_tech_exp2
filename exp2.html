@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Art Supplies Store - Customer Registration</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f0f8ff;
+    padding:20px;
+}
+
+h2{
+    text-align:center;
+    color:darkblue;
+    margin-bottom:10px;
+}
+
+p{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+form{
+    width:700px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+fieldset{
+    margin-bottom:20px;
+    padding:15px;
+    border:1px solid gray;
+    border-radius:8px;
+}
+
+legend{
+    color:darkblue;
+    font-weight:bold;
+}
+
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=number],
+input[type=date],
+input[type=time],
+input[type=url],
+select,
+textarea{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    margin-bottom:12px;
+}
+
+input[type=radio],
+input[type=checkbox],
+input[type=color],
+input[type=file],
+input[type=range]{
+    width:auto;
+    margin-right:5px;
+}
+
+input[type=submit],
+input[type=reset]{
+    width:130px;
+    padding:10px;
+    background:darkblue;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+input[type=submit]:hover,
+input[type=reset]:hover{
+    background:#002366;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>🎨 Online Art Supplies Store - Customer Registration Form</h2>
+
+<p><b>Created by: Shaik Afzal Hameed</b></p>
+
+<p><b>(All fields marked are required)</b></p>
+
+<form action="/server" method="get">
+
+<!-- Customer Information -->
+
+<fieldset>
+
+<legend>Customer Information</legend>
+
+<label>Customer Name</label>
+
+<input type="text"
+placeholder="Enter your full name"
+maxlength="30"
+required>
+
+<label>Customer ID</label>
+
+<input type="text"
+placeholder="ART24CUS001"
+pattern="ART(23|24).*"
+title="Customer ID should start with ART23 or ART24"
+required>
+
+<label>Email Address</label>
+
+<input type="email"
+placeholder="example@gmail.com"
+required>
+
+<label>Password</label>
+
+<input type="password"
+placeholder="Create Password"
+required>
+
+<label>Age</label>
+
+<input type="number"
+min="15"
+max="80"
+required>
+
+<label>Date of Birth</label>
+
+<input type="date"
+required>
+
+<label>Preferred Shopping Time</label>
+
+<input type="time">
+
+</fieldset>
+
+<!-- Shopping Preferences -->
+
+<fieldset>
+
+<legend>Shopping Preferences</legend>
+
+<label>Gender</label><br><br>
+
+<input type="radio" name="gender" required> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+
+<br><br>
+
+<label>Select Art Category</label>
+
+<select required>
+
+<option value="">--Choose Category--</option>
+
+<option>Painting Supplies</option>
+
+<option>Drawing Supplies</option>
+
+<option>Craft Materials</option>
+
+<option>Canvas & Easels</option>
+
+<option>Brushes</option>
+
+<option>Calligraphy Supplies</option>
+
+</select>
+
+<label>Interested Products</label><br><br>
+
+<input type="checkbox"> Acrylic Paints
+
+<input type="checkbox"> Watercolors
+
+<input type="checkbox"> Sketchbooks
+
+<input type="checkbox"> Paint Brushes
+
+<input type="checkbox"> Markers
+
+<input type="checkbox"> Canvas
+
+</fieldset>
+
+<!-- Additional Information -->
+
+<fieldset>
+
+<legend>Additional Information</legend>
+
+<label>Delivery Address</label>
+
+<textarea
+rows="4"
+placeholder="Enter your complete address"
+required></textarea>
+
+<label>Favorite Art Theme Color</label><br><br>
+
+<input type="color">
+
+<br><br>
+
+<label>Upload Artwork / Reference Image</label><br><br>
+
+<input type="file">
+
+<br><br>
+
+<label>Portfolio / Website</label>
+
+<input type="url"
+placeholder="https://yourportfolio.com">
+
+<label>Art Experience Level</label><br><br>
+
+Beginner
+<input type="range"
+min="0"
+max="100">
+Professional
+
+<br><br><br>
+
+<label>Mobile Number</label>
+
+<input
+type="text"
+placeholder="10-digit Mobile Number"
+pattern="[0-9]{10}"
+required>
+
+</fieldset>
+
+<input type="submit" value="Register">
+
+<input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
